@@ -125,5 +125,3 @@ services:
 ## Author
 
 **manimaran p g** ([manimaran04](https://hub.docker.com/u/manimaran04)), Codomax DevOps Intern
-
-GitHub: *add your repository link here*
